@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://discord.com/users/812358905421889546" target="_blank">
-    <img src="https://lanyard.cnrad.dev/api/812358905421889546?theme=white&borderRadius=14px&showDisplayName=true&bg=D8BFD8" />
+    <img src="https://lanyard.cnrad.dev/api/812358905421889546?theme=white&borderRadius=14px&showDisplayName=true&bg=FFE4B5" />
   </a>
 </p>
 
