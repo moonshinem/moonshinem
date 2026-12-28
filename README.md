@@ -1,31 +1,21 @@
-<h3 align="center">🩵 Back-End developer from Russia</h3>
-<p align="center">
-  <a href="https://t.me/amtttq" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-4680C2?style=for-the-badge&logo=Telegram&logoColor=white" />
-  </a>
-  <a href="https://vk.ru/moonshinemacriver target="_blank">
-    <img src="https://img.shields.io/badge/VK-4680C2?style=for-the-badge&logo=VK&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+  <img src="src/header.svg" width="900" alt="Moonshine · Back-end developer">
+</div>
+<br>
+<div>
+  <a href="https://t.me/amtttq"><img src="src/telegram.svg" height="40" alt="Telegram"></a>
+  <a href="https://vk.ru/moonshinemacriver"><img src="src/vk.svg" height="40" alt="VK"></a>
+  <a href="https://discord.com/users/812358905421889546"><img src="src/discord.svg" height="40" alt="Discord"></a>
+</div>
+<br>
 
-<p align="center">
-  <a href="https://discord.com/users/812358905421889546" target="_blank">
-    <img src="https://lanyard.cnrad.dev/api/812358905421889546?theme=white&borderRadius=14px&showDisplayName=true&bg=FFE4B5" />
-  </a>
-</p>
+I’m Moonshine, a back-end developer from Russia. I build tools for Arizona RP, from VK bots that handle rank applications to dashboards where moderators can review them. I write most of my services in TypeScript with Node.js and MySQL and deploy them on Linux with Docker and Nginx. I also write C++ and Lua for in-game tools.
 
----
-
-<h3 align="center">🧢 Stats</h3>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=moonshinem&theme=dark&border_radius=12&locale=ru&short_numbers=true&card_width=500&hide_border=true" />
-</p>
-
----
-
-<h3 align="center">🚁 Tech Stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,npm,js,mysql,rust,lua,linux,docker,nginx&perline=5" />
-</p>
+<h3>Selected Projects</h3>
+<div align="center">
+  <img src="src/projects.svg" width="900" alt="Arizona AI (05.08.2025 → Now) · Gerstlix (11.07.2026 → Now) · Kitsune Tech x Drake Tech (11.09.2025 → Now)">
+</div>
+<br><br>
+<div align="center">
+  <img src="src/activity.svg" width="900" alt="GitHub contributions over the past year">
+</div>
